@@ -82,6 +82,7 @@ min-height:100vh;
         <a href="seeds.php">Seeds</a>
         <a href="fertilizer.php">Fertilizer</a>
         <a href="pots.php">pots</a>
+        <a href="clinic.php">Plant Clinic</a>
 </div>
 
 <div class="nav-right">
